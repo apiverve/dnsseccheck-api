@@ -61,6 +61,7 @@ class DnsseccheckData {
   bool? valid;
   DnsseccheckDataRecords? records;
   List<dynamic>? errors;
+  bool? bogus;
   DnsseccheckDataDetails? details;
   String? status;
   String? recommendation;
@@ -73,6 +74,7 @@ class DnsseccheckData {
     this.valid,
     this.records,
     this.errors,
+    this.bogus,
     this.details,
     this.status,
     this.recommendation,
@@ -86,6 +88,7 @@ class DnsseccheckData {
       valid: json['valid'],
       records: json['records'] != null ? DnsseccheckDataRecords.fromJson(json['records']) : null,
       errors: (json['errors'] as List?)?.cast<dynamic>(),
+      bogus: json['bogus'],
       details: json['details'] != null ? DnsseccheckDataDetails.fromJson(json['details']) : null,
       status: json['status'],
       recommendation: json['recommendation'],
@@ -97,7 +100,7 @@ class DnsseccheckData {
 class DnsseccheckDataRecords {
   num? dnskey;
   num? ds;
-  String? nsec;
+  num? nsec;
 
   DnsseccheckDataRecords({
     this.dnskey,
