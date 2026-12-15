@@ -47,6 +47,9 @@ namespace APIVerve.API.DNSSECChecker
         [JsonProperty("errors")]
         public object[] Errors { get; set; }
 
+        [JsonProperty("bogus")]
+        public bool? Bogus { get; set; }
+
         [JsonProperty("details")]
         public Details Details { get; set; }
 
@@ -81,7 +84,7 @@ namespace APIVerve.API.DNSSECChecker
         public long? Ds { get; set; }
 
         [JsonProperty("nsec")]
-        public string Nsec { get; set; }
+        public long? Nsec { get; set; }
     }
 
     public partial class Premium
