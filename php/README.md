@@ -73,14 +73,15 @@ $client = new Client(
     "dnssecEnabled": true,
     "valid": true,
     "records": {
-      "dnskey": 3,
-      "ds": 2,
-      "nsec": "NSEC3"
+      "dnskey": 2,
+      "ds": 1,
+      "nsec": 1
     },
     "errors": [],
+    "bogus": false,
     "details": {
-      "dnskeyCount": 3,
-      "dsCount": 2
+      "dnskeyCount": 2,
+      "dsCount": 1
     },
     "status": "DNSSEC is properly configured with DS records at parent",
     "recommendation": "DNSSEC is properly configured",
