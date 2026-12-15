@@ -30,6 +30,7 @@ declare module '@apiverve/dnsseccheck' {
       valid:          boolean | null;
       records:        Records;
       errors:         any[];
+      bogus:          boolean | null;
       details:        Details;
       status:         null | string;
       recommendation: null | string;
@@ -45,7 +46,7 @@ declare module '@apiverve/dnsseccheck' {
   interface Records {
       dnskey: number | null;
       ds:     number | null;
-      nsec:   null | string;
+      nsec:   number | null;
   }
 
   export default class dnsseccheckWrapper {
